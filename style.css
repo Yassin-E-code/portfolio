@@ -22,6 +22,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 100;
+  background-color: #7c3aed;
 }
 .logoo {
   display: flex;
@@ -41,6 +42,7 @@ body {
 .navbar {
   display: flex;
   gap: 15px; 
+ 
 }
 .navbar a {
   background-color: rgba(19, 15, 38, 0.85);
