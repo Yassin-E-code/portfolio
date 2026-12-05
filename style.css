@@ -54,7 +54,9 @@ body {
   letter-spacing: 1px;
   transition: color 0.2s ease;
 }
-
+.navbar a:hover {
+  color:rgb(28, 255, 2);
+}
 
 
 .Cards {
