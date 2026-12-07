@@ -24,16 +24,7 @@ body {
   z-index: 100;
    background: linear-gradient(90deg, #8b5cf6, #000000);
 }
-.header span {
-  background-color: #1e183b;
-  color: #ffffff;
-  padding: 8px 18px;
-  border-radius: 9999px;
-  font-size: 0.9rem;
-  font-weight: 600;
-  border: 1px solid rgba(139, 92, 246, 0.3);
-  
-}
+
 .logoo {
   font-size: 1.5rem;
   font-weight: bold;
