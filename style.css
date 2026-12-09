@@ -34,13 +34,7 @@ body {
   border: 1px solid rgba(139, 92, 246, 0.3);
   
 }
-.logoo {
-  font-size: 1.5rem;
-  font-weight: bold;
-  color: #ffffff;
-  text-decoration: none;
-  letter-spacing: 1px;
-}
+
 
 .navbar {
   display: flex;
