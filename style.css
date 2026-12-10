@@ -8,7 +8,7 @@
 }
 
 body {
-  background-color:#ffffff
+  background-color:#6356758c
   
 
 }
@@ -18,7 +18,7 @@ body {
   display: flex;
   justify-content: space-between; 
   align-items: center;            
-  padding: 5px 1%;               
+  padding: 10px 1%;               
   position: sticky;
   top: 0;
   z-index: 100;
