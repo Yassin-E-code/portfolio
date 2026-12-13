@@ -95,14 +95,6 @@ body {
 
 
 
-
-.tech-stack span:hover {
-  transform: translateY(-3px);
-  background-color:rgba(138, 138, 138, 0.3);
-  color: #ffffff;
-}
-
-
 .social {
   display: flex;
   gap: 15px;
