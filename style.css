@@ -88,13 +88,6 @@ body {
   color: #e2e8f0;
   margin-bottom: 20px;
 }
-
-
-
-
-
-
-
 .social {
   display: flex;
   gap: 15px;
@@ -121,8 +114,6 @@ body {
   color: #ffffff;
   transform: translateY(-3px);
 }
-
-
 footer {
   text-align: center;
   padding: 40px 8%;
