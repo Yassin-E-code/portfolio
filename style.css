@@ -24,7 +24,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 100;
-   background: linear-gradient(90deg, #8b5cf6, #000000);
+   background: linear-gradient(90deg, #6039bb, #000000);
 }
 .header span {
   background-color: #1e183b;
