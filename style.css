@@ -62,8 +62,6 @@ body {
 .navbar a:hover {
   color:rgb(28, 255, 2);
 }
-
-
 .Cards {
 
   height: auto;
@@ -92,7 +90,6 @@ body {
   gap: 15px;
   margin-top: 20px;
 }
-
 .social a {
   display: flex;
   align-items: center;
@@ -107,7 +104,6 @@ body {
   border: 1px solid rgba(124, 58, 237, 0.3);
   transition: all 0.3s ease;
 }
-
 .social a:hover {
   background-color: rgb(28, 255, 2);
   color: #ffffff;
@@ -116,11 +112,10 @@ body {
 footer {
   text-align: center;
   padding: 40px 8%;
-  color: #64748b;
+  color: #000000;
   font-size: 0.9rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 10px;
-
 }
