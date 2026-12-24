@@ -67,7 +67,8 @@ body {
   transform: translateY(-3px);
 }
 .Cards {
-
+  display: flex;
+  flex-direction: column;
   height: auto;
   background-color: #251e4af4;
   margin: 30px 8%;
